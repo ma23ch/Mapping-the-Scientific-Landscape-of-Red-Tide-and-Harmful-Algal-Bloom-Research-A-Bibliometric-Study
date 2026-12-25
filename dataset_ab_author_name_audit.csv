@@ -1,0 +1,21 @@
+dataset,exact_AF_name_case_insensitive,original_records,original_TC,audited_records,audited_TC,record_difference,TC_difference
+A,"Gobler, Christopher J.",140,9264,141,9497,1,233
+A,"Jeong, Hae Jin",124,3675,124,3675,0,0
+A,"Qin, Boqiang",105,6551,105,6551,0,0
+A,"Anderson, Donald M.",96,7834,100,8357,4,523
+A,"Kudela, Raphael M.",83,5842,84,6082,1,240
+A,"Paerl, Hans W.",81,11499,81,11499,0,0
+A,"Glibert, Patricia M.",80,5609,81,5653,1,44
+A,"Zhang, Yunlin",76,4288,76,4288,0,0
+A,"Hu, Chuanmin",67,4178,68,4418,1,240
+A,"Zhu, Guangwei",62,3478,62,3479,0,1
+B,"Anderson, Donald M.",16,1130,16,1130,0,0
+B,"Stumpf, Richard P.",16,907,16,907,0,0
+B,"Moore, Stephanie K.",10,847,10,847,0,0
+B,"Brooks, Bryan W.",12,746,12,746,0,0
+B,"Davidson, Keith",12,723,12,723,0,0
+B,"Schaeffer, Blake A.",12,485,12,485,0,0
+B,"Kudela, Raphael M.",13,465,13,465,0,0
+B,"Cho, Kyung Hwa",10,267,10,267,0,0
+B,"Lee, Jiyoung",12,229,12,229,0,0
+B,"Chatterjee, Saurabh",11,139,11,139,0,0

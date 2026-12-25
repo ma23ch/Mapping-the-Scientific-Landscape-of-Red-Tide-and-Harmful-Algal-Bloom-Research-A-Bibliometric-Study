@@ -1,0 +1,422 @@
+{
+  "dataset_A": {
+    "records": 25550,
+    "unique_accessions": 25550,
+    "missing_accessions": 0,
+    "duplicate_accessions": 0,
+    "source_files": [
+      {
+        "file": "Dataset A-1/savedrecs (1).txt",
+        "records": 500,
+        "sha256": "2518b60d816d3398f2b83a090793805ae2526bdcc3d5095907fac489000c124f"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (10).txt",
+        "records": 500,
+        "sha256": "5385b6090c41c3d8bfa792cd31832fa84f22515195d21bf244b38e70c0dae010"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (11).txt",
+        "records": 500,
+        "sha256": "19a32f7a015ebd8b627fea21858ed8102398f9542f58e95c2bc5e6a3700da0b9"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (12).txt",
+        "records": 500,
+        "sha256": "450dcb142aa59b6180e110a6ea947dcbd8fe63a53956eb28bba6b0828b7a4ba8"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (13).txt",
+        "records": 500,
+        "sha256": "54d1fc1a4914e1ab0f7b5f36e9f6b42dc7d7cbb1007f45cf179bc7909a0f3d37"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (14).txt",
+        "records": 500,
+        "sha256": "fb4bbc2c8e9272cb25fd16f8488209500f35d512658852df8a9ac04fe2c50837"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (15).txt",
+        "records": 500,
+        "sha256": "dd7652e980aa463308f43565d57e3af29f8a22da5193b3313ceb025c6bf8f35b"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (16).txt",
+        "records": 500,
+        "sha256": "59b9e068eb5cc777507e83a9657ac5f1e99a7ca84e65962bd3b00707fda6f48d"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (17).txt",
+        "records": 500,
+        "sha256": "4983c3bc0f7500750bb59332985564aee8e3b70b0d628b029b4507d0f0bc9da3"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (18).txt",
+        "records": 500,
+        "sha256": "e102e7d842d6cbc946220e6de301a15bb0c1f421beb0571a902dae6ac06d19c2"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (19).txt",
+        "records": 500,
+        "sha256": "16de8adfe64459249536ae8cf7e213d39ff121056d4761256a55dcec7e4d1e37"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (2).txt",
+        "records": 500,
+        "sha256": "a7c135a3cd877bb6bd8fc0aa6ad2442d3eb99c328354285f2e3c914f108b4470"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (20).txt",
+        "records": 500,
+        "sha256": "74826883eecb516b60047e5c1e818c4528397517bcf7e628da57c7282a2f968a"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (21).txt",
+        "records": 500,
+        "sha256": "8854a5622d9c1e1920af223ac7ac12bf2c23a8a00e60c250887292d454630290"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (22).txt",
+        "records": 500,
+        "sha256": "b2bd7b54c3714fbb8717744eadbf05f865ece21c9221bb58a45447a1141a9fb3"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (23).txt",
+        "records": 500,
+        "sha256": "d0a2bd6d313d4c00fe3df65d153519506fc208ac4712c11b26b6cd1162d8d725"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (24).txt",
+        "records": 500,
+        "sha256": "f7cf87116b8a353d923de864383838e8e01632edced0a2efb2ff64234402ffa0"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (25).txt",
+        "records": 500,
+        "sha256": "a57b904030684da775e8bbeeb3127e794bbe1fdea17137270b670e7834a8f0e6"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (3).txt",
+        "records": 500,
+        "sha256": "153386dbba5dbc86079d54371ea5d10d6e524ad08fb87d6dd88bf3455f5ddf17"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (4).txt",
+        "records": 500,
+        "sha256": "dda48a5da0f3d47fe666a837f857e5dc081353ea8a79953e1246ceccbbb7f385"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (5).txt",
+        "records": 500,
+        "sha256": "3f875db1be484af5360e5b4c0351edae9c72f5eed281363b50ffa8182227ae60"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (6).txt",
+        "records": 500,
+        "sha256": "44978a2c371cdbefda947b5ece05736ed8a89e90e6d405dc15aacc199aae63e2"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (7).txt",
+        "records": 500,
+        "sha256": "ed3dcd7856d6cccad522da18768a0fb6d4c7f7082aa584d77b584042311f8f52"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (8).txt",
+        "records": 500,
+        "sha256": "8931075a77bc39ab165ac1767bb80b7518dbe6e7a6e53c1f3e55839b58a4eba5"
+      },
+      {
+        "file": "Dataset A-1/savedrecs (9).txt",
+        "records": 500,
+        "sha256": "a2612957bd0d2a9ea6cbd49cf845f2f5b49d851ea36e54282c2a0c4db4f9f03d"
+      },
+      {
+        "file": "Dataset A-1/savedrecs.txt",
+        "records": 500,
+        "sha256": "dd013b71d6a54603bda4cde87a7c4818b8a6bec23e5519a6d0ce07918498c785"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (26).txt",
+        "records": 500,
+        "sha256": "315a04901e7caa1e660e57794bdd2985214ef6bc584440ef735040bdae5c8fa8"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (27).txt",
+        "records": 500,
+        "sha256": "41366533d7daef361caa7a254ee217223adbc3aed7da6cccaec6792b115cdcb3"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (28).txt",
+        "records": 500,
+        "sha256": "48ec2f16f01add9b0ae9778fec8882e79cecb5879dda62f491e4b516bd88281b"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (29).txt",
+        "records": 500,
+        "sha256": "6e3916de8ffb94edaceff93082edb015a472c5765213265a2985f55e942a24c0"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (30).txt",
+        "records": 500,
+        "sha256": "577f0ae6d497d649a63a6d89e1b204d87524193d540d0376c03503df3eafae93"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (31).txt",
+        "records": 500,
+        "sha256": "28188278c94fc2ba8d45b8a41bde951a6bedefc9f650f4ab9bfd1ce441850db9"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (32).txt",
+        "records": 500,
+        "sha256": "9f57fecdd2c1d37611101b57335ae4a2489bc7c3b3d1e441deab48ca35d0051f"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (33).txt",
+        "records": 500,
+        "sha256": "43dd5bdb7449300fe62e03b85688ab4192df02749101cb385512807d8d5db5c0"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (34).txt",
+        "records": 500,
+        "sha256": "fe4972ca91e5da5db822c355a56ab80755ad39fd32422627799ba0bf95efaeef"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (35).txt",
+        "records": 500,
+        "sha256": "d5636127fa0905a5d399641501bc038a94683c62b999b492af2f71b529603376"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (36).txt",
+        "records": 500,
+        "sha256": "d9e2946acfe50b1a50fc7a505f4c498ac800d36d7fcd9669ab8f2039f3b4c40a"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (37).txt",
+        "records": 500,
+        "sha256": "cc6a3984b2e7d625b04214dcbc31052c5f5fa111c74dd05b9bf25b492ec49fe3"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (38).txt",
+        "records": 500,
+        "sha256": "b6cd8e5ec0ebe05bc0e781c3d671fa4a78ea1dae5efd0fd14b485583894c3e87"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (39).txt",
+        "records": 500,
+        "sha256": "e8929427555f52ec997771b97c032780311353040d520ae6c9e9bf926bc4c993"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (40).txt",
+        "records": 500,
+        "sha256": "87b7c020a83d0d3421e182ae74ed4f2b91d1c3a51f6d0827567c7081baa1e3c7"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (41).txt",
+        "records": 500,
+        "sha256": "92c00dbe26e8f0489df318a1fbb7940ccd19fb1d937c538fd051375d2d868993"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (42).txt",
+        "records": 500,
+        "sha256": "1b3890c690a11b7ab789555bfd9d7b068bdb8bcdf8e0966f2e23275654f125ef"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (43).txt",
+        "records": 500,
+        "sha256": "c3c4497ef20ae4907ad86fa73e7097bcd87d6fb640a6ba053fcc281f84e0dbf7"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (44).txt",
+        "records": 500,
+        "sha256": "0ed926a7ba1914b1a3da0fc834701e265e731070bbb386c53a59d3d2535e3073"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (45).txt",
+        "records": 500,
+        "sha256": "dff7b3d0f7cd49cb728ab7112eca3c1d61f9716c44f7f09c1d317c1713fc6d5f"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (46).txt",
+        "records": 500,
+        "sha256": "b5e10b488f9c2ba8e6dd5cd5ca215f38e7f4e190f925bb4c7c0b7e9830894e38"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (47).txt",
+        "records": 500,
+        "sha256": "8a113ec92d3320a09b018054d14b579b81fbdd02317cbfb2b04485e576b52603"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (48).txt",
+        "records": 500,
+        "sha256": "5d6bedcbe3203e3e0be3d34fe69f845c25b1c983d1c642d19adfdaca0bec78af"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (49).txt",
+        "records": 500,
+        "sha256": "a407071f7cad8386dbe8334f07fd1302fa3b753ea4cddfd5e770cfefee74a5cf"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (50).txt",
+        "records": 500,
+        "sha256": "6e9be5db34e8952830a0e9f6d5082e26ad7b6d9cf104e49d97fc5d9e5f743750"
+      },
+      {
+        "file": "Dataset A-2/savedrecs (51).txt",
+        "records": 50,
+        "sha256": "a2c76a95b8df4eed3989926ca04adbb855492c825ff0b2bc1891bec210f36159"
+      }
+    ],
+    "export_date_DA": {
+      "2026-02-03": 25550
+    },
+    "effective_year_range": [
+      1990,
+      2025
+    ],
+    "early_access_records": 4881,
+    "early_access_year_differs_from_final": 860,
+    "final_year_2026_with_early_access_2025": 143,
+    "missing_affiliation_records": 709,
+    "legacy_US_without_country_suffix": 132,
+    "document_types": {
+      "Article": 21475,
+      "Article; Book": 1,
+      "Article; Book Chapter": 281,
+      "Article; Data Paper": 26,
+      "Article; Early Access": 61,
+      "Article; Proceedings Paper": 716,
+      "Article; Retracted Publication": 6,
+      "Bibliography; Early Access": 1,
+      "Biographical-Item": 1,
+      "Book": 3,
+      "Book Review": 3,
+      "Correction": 67,
+      "Correction, Addition": 1,
+      "Editorial Material": 170,
+      "Editorial Material; Book Chapter": 11,
+      "Editorial Material; Early Access": 2,
+      "Fiction, Creative Prose": 1,
+      "Letter": 28,
+      "Meeting Abstract": 160,
+      "Music Performance Review": 1,
+      "News Item": 60,
+      "Note": 42,
+      "Poetry": 2,
+      "Proceedings Paper": 945,
+      "Reprint": 2,
+      "Review": 1445,
+      "Review; Book Chapter": 35,
+      "Review; Early Access": 4
+    },
+    "languages": {
+      "Arabic": 1,
+      "Chinese": 65,
+      "Croatian": 1,
+      "English": 25286,
+      "English; Spanish": 1,
+      "French": 16,
+      "German": 7,
+      "Hungarian": 1,
+      "Japanese": 82,
+      "Korean": 5,
+      "Polish": 4,
+      "Portuguese": 7,
+      "Russian": 13,
+      "Spanish": 60,
+      "Unspecified": 1
+    },
+    "exported_TC_sum": 933474,
+    "flagged_record": {
+      "DOI": "10.1016/j.hal.2011.10.020",
+      "UT": "WOS:000300818000011",
+      "TC": 42843,
+      "Z9": 45913,
+      "share_of_TC": 0.04589629705808625
+    },
+    "TC_sum_excluding_flagged_record": 890631
+  },
+  "dataset_B": {
+    "records": 1125,
+    "unique_accessions": 1125,
+    "missing_accessions": 0,
+    "duplicate_accessions": 0,
+    "source_files": [
+      {
+        "file": "savedrecs (1).txt",
+        "records": 500,
+        "sha256": "1d5871bae092f0e0501250e1f33f0ac5b92727f4a4e774865b6069e27492983d"
+      },
+      {
+        "file": "savedrecs (2).txt",
+        "records": 125,
+        "sha256": "902c469d14d7746e6bf3d4e5b4dacb29feb10e1301f4acab293a28043385e5aa"
+      },
+      {
+        "file": "savedrecs.txt",
+        "records": 500,
+        "sha256": "ce5185cbdbf53d8dc2a77af2abb378cafa14d6d6bd05468f2b661367d438cb37"
+      }
+    ],
+    "export_date_DA": {
+      "2026-03-02": 1125
+    },
+    "effective_year_range": [
+      1992,
+      2025
+    ],
+    "early_access_records": 338,
+    "early_access_year_differs_from_final": 57,
+    "final_year_2026_with_early_access_2025": 13,
+    "missing_affiliation_records": 3,
+    "legacy_US_without_country_suffix": 1,
+    "document_types": {
+      "Article": 943,
+      "Article; Book Chapter": 7,
+      "Article; Data Paper": 2,
+      "Article; Early Access": 3,
+      "Article; Proceedings Paper": 20,
+      "Letter": 1,
+      "Meeting Abstract": 2,
+      "Proceedings Paper": 51,
+      "Review": 95,
+      "Review; Book Chapter": 1
+    },
+    "languages": {
+      "Chinese": 3,
+      "English": 1120,
+      "French": 1,
+      "Spanish": 1
+    },
+    "exported_TC_sum": 77806,
+    "flagged_record": {
+      "DOI": "10.1016/j.hal.2011.10.020",
+      "UT": "WOS:000300818000011",
+      "TC": 42946,
+      "Z9": 46230,
+      "share_of_TC": 0.5519625735804436
+    },
+    "TC_sum_excluding_flagged_record": 34860
+  },
+  "overlap": {
+    "shared_accessions": 1055,
+    "B_only": 70,
+    "A_only": 24495,
+    "shared_fraction_of_B": 0.9377777777777778,
+    "shared_fraction_of_A": 0.04129158512720157,
+    "B_vs_A_TC_different_for_shared": 237
+  },
+  "audit": {
+    "A_annual_counts_matched": 36,
+    "B_annual_counts_matched": 36,
+    "A_country_counts_and_TC_matched": 20,
+    "A_author_exact_AF_original_both_matched": 4,
+    "B_author_exact_AF_original_both_matched": 10,
+    "A_journal_original_NP_TC_h_g_matched": 9
+  },
+  "notes": [
+    "Exact full names (AF) are counted once per record; no merging of name variants or identity disambiguation. This is not a complete career or author ranking.",
+    "The country rule includes US postal state/ZIP suffixes and a known legacy Monterey Bay address; country counts are nonexclusive.",
+    "The same unusually high exported citation count is present in both exports at different export dates. Sensitivity excludes only its citation contribution; it is not a correction.",
+    "Network metrics are not recalculated. No search is rerun in Web of Science."
+  ]
+}

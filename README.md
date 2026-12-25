@@ -6,10 +6,10 @@ Data and reproducibility materials for a bibliometric study of red tide and harm
 
 | Dataset | Search date | Records | Repository files |
 | --- | --- | ---: | --- |
-| A: Broad bloom literature | February 1, 2026 | 25,550 (reported retrieval total) | `Dataset A-1.7z`, `Dataset A-2.7z` |
+| A: Broad bloom literature | February 1, 2026 | 25,550 (verified from the exports) | `Dataset A-1.7z`, `Dataset A-2.7z` |
 | B: Targeted bloom, modeling, and health literature | March 1, 2026 | 1,125 (verified from the exports) | `Dataset B/savedrecs.txt`, `savedrecs (1).txt`, `savedrecs (2).txt` |
 
-The Dataset B export-date metadata (`DA`) is March 2, 2026. The two searches were independently constructed; Dataset B should not be treated as a verified subset of Dataset A. The retrieval-count ratio (4.4%) does not represent the prevalence of validated health forecasts.
+Export-date metadata (`DA`) are February 3, 2026 (A) and March 2, 2026 (B). Accession-ID matching identifies 1,055 records common to both corpora (93.8% of B); 70 records occur in B only. The independently constructed searches do not form a strict nested subset. The retrieval-count ratio (4.4%) does not represent the prevalence of validated health forecasts.
 
 ## Search strategy
 
@@ -38,7 +38,7 @@ AND
  "epidemiology*" OR "shellfish poisoning")
 ```
 
-These are the reported query terms. The archived exports preserve the retrieval snapshot; rerunning the searches later may yield different records or citation counts. The actual Dataset B export includes multiple document types and languages.
+These are the reported query terms. The archived exports preserve the retrieval snapshot; rerunning the searches later may yield different records or citation counts. Both archived corpora contain multiple document types and languages.
 
 ## Reproducibility: Dataset B
 
@@ -66,8 +66,33 @@ Citation totals use the exported Web of Science Core Collection times-cited fiel
 
 The companion country table preserves the original exported values and reports a sensitivity calculation excluding only this record's citation contribution. Under this calculation, Scotland's citation total is 897 rather than 43,843 and the USA total is 21,212 rather than 64,158. Publication counts are unchanged. The sensitivity calculation is not a replacement citation estimate. The source citation metadata should be independently checked against Web of Science before interpreting comparative citation rankings.
 
+## Reproducibility: Dataset A and cross-corpus checks
+
+Extract the two original 7z archives into a common directory (preserving their Dataset A-1 and Dataset A-2 directories), then run:
+
+```bash
+python audit_dataset_a_and_overlap.py --source-a . --source-b "Dataset B" --output-dir audit_results
+```
+
+The combined audit reads 52 A export files and the three B export files. It does not modify the archives. The accompanying files are:
+
+- `dataset_ab_audit_summary.json`: file checksums, record integrity, publication-year metadata, overlap and citation sensitivity.
+- `dataset_ab_annual_counts.csv`: original chart counts and independent counts under early-access and final-year rules.
+- `dataset_ab_country_counts.csv`: affiliation counts and exported citations, with and without the flagged citation contribution.
+- `dataset_ab_author_name_audit.csv`: original and audited counts for the selected author name strings.
+- `dataset_a_journal_audit.csv`: original and audited exact-source publication and citation metrics.
+
+### Results
+
+- Dataset A has 25,550 unique accession IDs, no missing or duplicate IDs. Dataset B has 1,125 unique IDs. All 36 annual chart counts for each corpus match using early-access year when present; 143 A records and 13 B records with final year 2026 were first available in 2025.
+- Of the 1,125 B records, 1,055 are also present in A and 70 are B-only; 24,495 A records are A-only. This overlap does not establish the prevalence of validated health forecasting.
+- All 20 reported A country publication and citation totals reproduce using full affiliation counting, including normalization of legacy US state/ZIP addresses and a Monterey Bay address. The previously published B audit reproduces all 21 B country values. Missing C1 addresses: 709 (A) and 3 (B).
+- Exact case-insensitive full author names (AF), without identity merging, reproduce four of ten original A rows and all ten B rows. Six A rows were revised under this explicit rule. Paerl: 81 records and 11,499 citations; Gobler: 141 and 9,497; Anderson: 100 and 8,357. These are name-string counts, not career totals or independently disambiguated identities.
+- Exact journal-source (SO) matching reproduces nine of ten A rows (NP, TC, h and g). Marine Ecology Progress Series is revised to 556 publications, 34,761 citations, h=93, g=150.
+- The same unusually high citation field (DOI 10.1016/j.hal.2011.10.020, accession WOS:000300818000011) occurs in both exports: A TC=42,843; B TC=42,946. In A, total exported TC is 933,474; withholding that record's contribution gives 890,631, Scotland 17,578 instead of 60,421, and USA 405,626 instead of 448,469. In B the corresponding values are 34,860 instead of 77,806, Scotland 897 instead of 43,843, and USA 21,212 instead of 64,158. These are sensitivity calculations, not corrections to the source fields.
+
 ## Scope and limitations
 
-The current record-level audit covers Dataset B only. Dataset A's full accession-level count, duplication, cross-dataset overlap, citation fields, and network calculations have not yet been independently checked in this audit; no full reproducibility claim is made for these outputs. The original exports have not been modified. Bibliometrics measure indexed scholarly visibility rather than HAB risk, management effectiveness, or the quality of an individual publication.
+The archived record counts, temporal series, overlap, affiliation totals and selected author and journal metrics have been checked. Network calculations (including total link strength, co-citation and thematic maps) were not rerun. The flagged TC field is verified as exported, not independently confirmed as a correct citation count in the live WoS database. The original exports remain unchanged. Bibliometrics measure indexed scholarly visibility rather than HAB risk, management effectiveness, or the quality of an individual publication.
 
-Web of Science metadata remain subject to applicable provider and institutional access terms. The audit script produces aggregate summaries from existing exports without redistributing additional raw records. Users should confirm applicable permissions before reusing or redistributing the underlying metadata.
+Web of Science metadata remain subject to applicable provider and institutional access terms. The audit scripts produce aggregate summaries from existing exports without redistributing additional raw records. Users should confirm applicable permissions before reusing or redistributing the underlying metadata.
