@@ -1,0 +1,7 @@
+dataset,scope,records,corpus_records,percent_of_corpus,missing_abstract,missing_both_keyword_fields,records_2020_2025,percent_2020_2025,USA_affiliation_records,China_affiliation_records
+A,all_records,25550,25550,100.0,776,777,9800,38.3562,8261,6245
+A,specific_HAB_terms,13223,25550,51.7534,550,449,5616,42.4715,4868,3314
+A,specific_HAB_or_cyanobacteria_bloom_terms,13986,25550,54.7397,551,450,6027,43.0931,5020,3684
+B,all_records,1125,1125,100.0,3,14,649,57.6889,569,188
+B,specific_HAB_terms,977,1125,86.8444,3,13,578,59.1607,530,151
+B,specific_HAB_or_cyanobacteria_bloom_terms,1068,1125,94.9333,3,13,632,59.176,548,181

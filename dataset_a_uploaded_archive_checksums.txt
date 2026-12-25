@@ -1,0 +1,3 @@
+SHA-256 of author-supplied original archive copies (remote archive hashes not independently retrieved):
+1757a3a5c264da04e1645c7746916f5bd180e39c74bb9837850946ccca42986c  Dataset A-1.7z
+63fc7200134d0c7bde0a5a8ec0fcd26f34f049cc96bddf57be078162b52a87cd  Dataset A-2.7z
