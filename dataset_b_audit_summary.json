@@ -1,0 +1,67 @@
+{
+  "source_files": [
+    {
+      "filename": "savedrecs (1).txt",
+      "records": 500,
+      "sha256": "1d5871bae092f0e0501250e1f33f0ac5b92727f4a4e774865b6069e27492983d"
+    },
+    {
+      "filename": "savedrecs (2).txt",
+      "records": 125,
+      "sha256": "902c469d14d7746e6bf3d4e5b4dacb29feb10e1301f4acab293a28043385e5aa"
+    },
+    {
+      "filename": "savedrecs.txt",
+      "records": 500,
+      "sha256": "ce5185cbdbf53d8dc2a77af2abb378cafa14d6d6bd05468f2b661367d438cb37"
+    }
+  ],
+  "records": 1125,
+  "unique_accession_ids": 1125,
+  "duplicate_accession_ids": 0,
+  "missing_accession_ids": 0,
+  "missing_affiliation_records": 3,
+  "export_date_field_DA": {
+    "2026-03-02": 1125
+  },
+  "early_access_records": 338,
+  "early_access_year_differs_from_final": 57,
+  "effective_year_range": [
+    1992,
+    2025
+  ],
+  "final_year_2026_with_early_access_2025": 13,
+  "document_types_as_exported": {
+    "Article": 943,
+    "Article; Book Chapter": 7,
+    "Article; Data Paper": 2,
+    "Article; Early Access": 3,
+    "Article; Proceedings Paper": 20,
+    "Letter": 1,
+    "Meeting Abstract": 2,
+    "Proceedings Paper": 51,
+    "Review": 95,
+    "Review; Book Chapter": 1
+  },
+  "languages_as_exported": {
+    "Chinese": 3,
+    "English": 1120,
+    "French": 1,
+    "Spanish": 1
+  },
+  "exported_TC_sum": 77806,
+  "flagged_record": {
+    "doi": "10.1016/j.hal.2011.10.020",
+    "accession_id": "WOS:000300818000011",
+    "exported_TC": 42946,
+    "exported_Z9": 46230,
+    "fraction_of_total_TC": 0.551963
+  },
+  "TC_sum_excluding_flagged_record": 34860,
+  "notes": [
+    "TC is the exported Web of Science Core Collection times cited; Z9 is the all-database field.",
+    "Country counts are nonexclusive and count each record once per country.",
+    "Excluding the flagged record is a sensitivity calculation, not a correction of its citations.",
+    "No Dataset A record-level assertions or cross-dataset overlap are computed."
+  ]
+}
