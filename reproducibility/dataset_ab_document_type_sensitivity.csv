@@ -1,0 +1,5 @@
+dataset,scope,records,corpus_records,percent_corpus,records_2020_2025,percent_2020_2025,records_with_English_language_label,retracted_publication_records,USA_affiliation_records,China_affiliation_records
+A,all,25550,25550,100.0,9800,38.3562,25287,6,8261,6245
+A,article_review_excluding_retracted,24044,25550,94.1057,9503,39.5234,23808,0,7798,5949
+B,all,1125,1125,100.0,649,57.6889,1120,0,569,188
+B,article_review_excluding_retracted,1071,1125,95.2,629,58.7302,1066,0,542,181
